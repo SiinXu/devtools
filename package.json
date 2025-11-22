@@ -1,0 +1,18 @@
+{
+  "name": "devfest-workshop",
+  "version": "1.0.0",
+  "description": "Google DevFest Workshop - Chrome DevTools MCP Server",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [
+    "devfest",
+    "chrome-devtools",
+    "mcp-server",
+    "workshop"
+  ],
+  "author": "Siin",
+  "license": "MIT"
+}
